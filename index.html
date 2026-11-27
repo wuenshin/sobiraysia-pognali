@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171817">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="Кирилл, с днём рождения! Личное письмо Данила к 23-летию — о первой дороге, общих историях и дружбе на расстоянии.">
+  <title>Собирайся. Погнали. — Кириллу на 23-летие</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="content.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#story">Перейти к истории</a>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="В начало">С. П.</a>
+    <nav class="chapter-nav" aria-label="Главы истории" id="chapter-nav"></nav>
+    <div class="top-actions">
+      <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false" hidden>
+        <span class="sound-dot" aria-hidden="true"></span><span id="sound-label">Звук выключен</span>
+      </button>
+      <span class="page-count" id="page-count" aria-live="polite">01 / 07</span>
+    </div>
+    <div class="progress-track" aria-hidden="true"><span id="progress-bar"></span></div>
+  </header>
+
+  <main id="story">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/images/first-walk/foros-church.jpg" alt="Форосская церковь над морем, цель той самой пешей дороги" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="overline">От Данила · 27 ноября 2026</p>
+        <h1 id="hero-title">Собирайся.<br><em>Погнали.</em></h1>
+        <p class="hero-subtitle">Кирилл, с днём рождения, брат!<br>Тебе 23 — я собрал для тебя нашу историю.<br>Это мой небольшой подарок.</p>
+        <a class="start-link" href="#chapter-01"><span>Начать историю</span><span class="arrow" aria-hidden="true">↓</span></a>
+      </div>
+      <span class="hero-index" aria-hidden="true">01 — 07</span>
+    </section>
+
+    <div class="story-shell">
+      <div class="film-rail" aria-hidden="true"><span></span></div>
+      <div id="chapters"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>Севастополь · 27.11.2026</span>
+    <a href="#top">Смотреть сначала ↑</a>
+    <span>Кириллу · от Данила</span>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр фотографии">
+    <button class="lightbox-close" type="button" aria-label="Закрыть фотографию">×</button>
+    <figure><img id="lightbox-image" alt=""></figure>
+  </dialog>
+  <audio id="background-audio" loop preload="none"></audio>
+</body>
+</html>
